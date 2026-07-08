@@ -1,0 +1,46 @@
+canonical_identifier: bkk:krp/KR6t0117/T/v1
+canonical_location: https://kanripo.org/bkk/KR6t0117/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 1, filename: KR6t0117_001-T.yaml, hash: 'sha256:a65bd36e6e7600e83a8398566e00541247e20dd1844d2856dbfe39951a5c2a4e'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6t0117_001-T.markers.yaml, hash: 'sha256:6d30dae0c2c082e89c1be9ff79304f4cb47fe5475bbe7a5033129751292caadd'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 4708
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6t0117_T_001-0265a04.h.1
+    span:
+    - body
+    - 0
+    - 4708
+  label: 法華懺法
+  type: section
+  level: 2
+metadata:
+  title: 法華懺法
+  identifiers:
+    krp: KR6t0117
+    canon: T
+    vol: '77'
+    'no': '2417'
+  tags:
+    kr-categories: KR6t
+  source:
+    repository: tls-texts
+    path: data/tls/KR6t0117.xml
+  edition:
+    short: T
+hash: sha256:1b54d47ef67cc48b03b089ea0bb32481e186c4ceefc830bddf17abe8fb15f90b
